@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4</title>
+</head>
+<body>
+    <h1>Task 4</h1>
+    <script>
+//         # Array and Object Tasks 
+
+// ---
+
+// ## Array Tasks (15)
+
+// 1. Create an array of 5 colors. Print the first and last color.
+    //  const color = ['yelow',"blue","pink","red","orange"]
+    //  console.log(color[0],color[color.length-1]);
+     
+// 2. Create an array of 4 numbers. Replace the second number with a new value.
+    //  const num =[1,2,3,4]
+    //  num[1]=22
+    //  console.log(num);
+     
+// 3. Create an array of 3 fruits. Add one fruit at the end using `push()`.
+    // const fruits = ["apple","mango","orange"]
+    // fruits.push("banana")
+    // console.log(fruits);
+    
+// 4. Create an array of 3 items. Remove the last item using `pop()`.
+// const num =[1,2,3]
+// num.pop()
+// console.log(num);
+
+// 5. Create an array of countries. Add one country at the beginning using `unshift()`.
+// const num = [1,2,34,5] 
+// num.unshift(0)
+// console.log(num);
+
+// 6. Remove the first element of an array using `shift()`.
+// const num = [1,2,34,5] 
+// num.shift()
+// console.log(num);
+
+// 7. Create an array and find its length.
+// const num = [1,2,34,5] 
+
+// console.log(num.length);
+
+// 8. Create an array of names and check if a specific name exists using `includes()`.
+// const name = ['shivam','satyam','rinku']
+// const check = name.includes('shivam')
+// console.log(check);
+
+// 9. Join an array of 3 words into one string using `join()`.
+// const arr = ["hello","world","namste"]
+// const joinArr = arr.join(" ")
+// console.log(joinArr);
+
+// 10. Convert a string into an array using `split()`.
+// let str = "shivam"
+// let arr = str.split("")
+// console.log(arr);
+
+// 11. Create an array and copy a part of it using `slice()`.
+// const arr = [1,2,3,4,5,6,7]
+// let arr2=arr.slice(2.5)
+// console.log(arr2)
+// 12. Replace items in an array using `splice()` (without looping).
+// const arr = [1,2,3,4,5]
+// const arr2=arr.splice(2,4)
+// console.log(arr2);
+
+
+// 13. Merge two arrays using `concat()`.
+// const arr=[1,2,3]
+// const arr2=[4,5,6]
+// console.log(arr.concat(arr2));
+
+
+// 14. Sort an array of strings alphabetically using `sort()`.
+// const arr = ["stayam","kundan","ayan","rahul"]
+// console.log(arr.sort());
+
+// 15. Reverse an array using `reverse()`.
+// const arr =[1,2,3,4,5]
+// console.log(arr.reverse());
+
+
+// ---
+
+// ## Object Tasks (15)
+
+// 1. Create an object representing a student with name, age, and city.
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// console.log(student);
+
+// 2. Access and print any one property of the object.
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// console.log(student.name);
+// 3. Add a new property `grade` to the student object.
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// console.log(student.grade="B",student);
+
+// 4. Update the value of the `city` property.
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// student.city="Mumbai"
+// console.log(student);
+
+// 5. Delete a property from an object using `delete`.
+//  const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// console.log();
+// 6. Create an object for a car with model, year, and color.
+// const car = {
+//     model:"punch",
+//     year:2020,
+//     color:"gray"
+// }
+// console.log(car);
+// 7. Print all keys of the object using `Object.keys()`.
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// console.log(Object.keys(student));
+// 8. Print all values of an object using `Object.values()`.
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// console.log(Object.values(student));
+// 9. Create an object and check if a specific property exists using `hasOwnProperty()`.
+const student = {
+    name:"shivam",
+    age:20,
+    city:"ahmedabad"
+}
+console.log(Object.hasOwnProperty("name"));
+// 10. Nest an object inside another object (e.g., user.profile).
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// const student_profile = {
+//     id:"ysd2445",
+//     like:200,
+    
+// }
+// const newStudent = Object.assign({},student,student_profile)
+// console.log(newStudent.id);
+// 11. Access a nested object property.
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// const student_profile = {
+//     id:"ysd2445",
+//     like:200,
+    
+// }
+// Object.assign({},student,student_profile)
+// console.log(newStudent.id);
+// 12. Freeze an object using `Object.freeze()` and try updating it.
+//  const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+
+// Object.freeze(student)
+// student.name = "rahul"
+// console.log(student.name);
+
+// 13. Seal an object using `Object.seal()` and try adding/removing properties.
+//  const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+
+// Object.seal(student)
+// student.name = "rahul"
+// console.log(student.name);
+
+// 14. Combine two objects using `Object.assign()`.
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// const student_profile = {
+//     id:"ysd2445",
+//     like:200,
+    
+// }
+// Object.assign({},student,student_profile)
+// 15. Convert an object into an array of key–value pairs using `Object.entries()`.
+
+// ---
+// const student = {
+//     name:"shivam",
+//     age:20,
+//     city:"ahmedabad"
+// }
+// const arr = Object.entries(student)
+// console.log(arr);
+
+
+let a=200;
+let b=10;
+// let c;
+// let d=50;
+// let largest;
+a=a+b //200-10=190
+b=a-b //190+10=200
+a=a-b
+
+console.log(a,b);
+
+
+// console.log( "before swapping","a:",a,"b:",b);
+// c=a;
+// a=b;
+// b=c;
+
+// console.log("After swapping","a:",a,"b:",b);
+
+//largest of two number
+
+//   if(a>b){
+// largest = a
+//   }else{
+//     largest = b
+//   }
+
+//   console.log('largest number is',largest);
+  
+//largest among three number
+
+// if(a>b && a>d){
+//     largest = a;
+// } else if(b>a && b>d){
+//     largest = b;
+// }else{
+//     largest = d;
+// }
+
+//  console.log('largest number is',largest);
+
+    </script>
+</body>
+</html>

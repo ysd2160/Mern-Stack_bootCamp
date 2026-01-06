@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task -3</title>
+</head>
+
+<body>
+    <h1>Task 3 </h1>
+    # Lecture 6 — Practical Tasks (String, Number, Math Methods)
+
+    ## String Method Tasks
+
+    1. Take a string: **"JavaScript Programming"**.
+    Print the string in lowercase, uppercase, and its length.
+
+    2. From the string **"Frontend Development"**, extract the word **"Frontend"** using `slice()`.
+
+    3. Take a string with extra spaces: **" Learn JS Fast "**.
+    Remove the spaces using `trim()`.
+
+    4. Check if the string **"welcome to coding"** contains the word **"coding"** using `includes()`.
+
+    5. Replace all occurrences of **"JS"** with **"JavaScript"** in
+    **"JS is fun. I like JS. JS is powerful."** using `replaceAll()`.
+
+    6. Convert the string **"A,B,C,D,E"** into an array.
+
+    7. Find the position of the word **"World"** in the string **"Hello World"** using `indexOf()`.
+
+    8. Extract the last **4 characters** from the string **"JavaScript"**.
+
+    9. Capitalize the first letter of the string **"developer"**.
+
+    10. Count how many times the letter **"a"** appears in **"banana"**.
+
+    ---
+
+    ## Number Method Tasks
+
+    11. Convert the number **45.6789** to:
+
+    * 2 decimal places
+    * 3 significant digits
+
+    12. Convert the number **200** to a string.
+
+    13. Convert the string **"120px"** into a number using `parseInt()`.
+
+    14. Convert the string **"99.5kg"** into a float using `parseFloat()`.
+
+    15. Check whether the value **"hello"** is a number using `isNaN()`.
+
+    16. Extract the **integer part** from **87.653** using any method.
+
+    ---
+
+    ## Math Method Tasks
+
+    17. Generate a **random number between 1 and 50**.
+
+    18. Round the number **6.78** using:
+
+    * `Math.round()`
+    * `Math.floor()`
+    * `Math.ceil()`
+
+    19. Find the **maximum and minimum** value from: **12, 45, 3, 99, 7**.
+
+    20. Calculate:
+
+    * Square root of **256**
+    * **3 raised to the power of 4**
+    * Absolute value of **-123**
+
+    <script>
+        //1. Take a string: **"JavaScript Programming"**.
+        //Print the string in lowercase, uppercase, and its length.
+
+        // let str = "JavaScript Programming"
+        // console.log(str.toLowerCase());
+        // console.log(str.toUpperCase());
+        // console.log(str.length);
+
+        // 2. From the string **"Frontend Development"**, extract the word **"Frontend"** using `slice()`.
+        //  let str = 'Frontend Development'
+        //  console.log(str.slice(0,8));
+
+
+        //3. Take a string with extra spaces: **" Learn JS Fast "**.
+        //  Remove the spaces using `trim()`.
+      
+        // let str  = '   Learn JS Fast '
+        // console.log(str.trim());
+        
+        //   4. Check if the string **"welcome to coding"** contains the word **"coding"** using `includes()`.
+
+        // let str = 'welcome to coding'
+        // console.log(str.includes("coding"));
+        
+      
+        //   5. Replace all occurrences of **"JS"** with **"JavaScript"** in
+        //   **"JS is fun. I like JS. JS is powerful."** using `replaceAll()`.
+// let str = "JS is fun. I like JS. JS is powerful."
+// console.log(str.replaceAll("JS","javaScript"));
+
+
+        
+        //   6. Convert the string **"A,B,C,D,E"** into an array.
+        // let str = "A,B,C,D,E"
+        // console.log(str.split(","));
+        
+      
+        //   7. Find the position of the word **"World"** in the string **"Hello World"** using `indexOf()`.
+        // let str = 'Hello World'
+        // console.log(str.indexOf("World"));
+        
+      
+        //   8. Extract the last **4 characters** from the string **"JavaScript"**.
+        // let str = "JavaScript"
+        // console.log(str.slice(1,5))
+      
+        //   9. Capitalize the first letter of the string **"developer"**.
+
+        // let str = 'developer'
+        // console.log(str.replace("d","D"));
+        
+      
+        //   10. Count how many times the letter **"a"** appears in **"banana"**.
+    //   let str = 'banana'
+    //   console.log(str.split("a"))
+        //   ---
+      
+        //   ## Number Method Tasks
+      
+        //   11. Convert the number **45.6789** to:
+      
+        //   * 2 decimal places
+        //   * 3 significant digits
+        // let num = 45.6789
+        // console.log(num.toFixed(2));
+        
+        
+      
+        //   12. Convert the number **200** to a string.
+
+        // let num = 200
+        // console.log(num.toString());
+        
+      
+        //   13. Convert the string **"120px"** into a number using `parseInt()`.
+        // let str = '120px'
+        // console.log(parseInt(str));
+        
+      
+        //   14. Convert the string **"99.5kg"** into a float using `parseFloat()`.
+        // let str = '99.5kg'
+        // console.log(parseFloat(str));
+        
+      
+        //   15. Check whether the value **"hello"** is a number using `isNaN()`.
+        // let str = 'hello'
+        
+        // console.log(isNaN(str));
+        
+
+      
+        //   16. Extract the **integer part** from **87.653** using any method.
+      
+        //   ---
+//         let num = 87.653;
+// console.log(parseInt(num));
+// console.log(Math.ceil(num));
+
+      
+        //   ## Math Method Tasks
+      
+        //   17. Generate a **random number between 1 and 50**.
+        // console.log(Math.floor(Math.random()*50));
+        
+      
+        //   18. Round the number **6.78** using:
+      
+        //   * `Math.round()`
+        //   * `Math.floor()`
+        //   * `Math.ceil()`
+        // let num = 6.78
+        // console.log(Math.round(num));
+        // console.log(Math.floor(num));
+        // console.log(Math.ceil(num));
+        
+      
+        //   19. Find the **maximum and minimum** value from: **12, 45, 3, 99, 7**.
+        // console.log(Math.min(12,45,3,99,7));
+        // console.log(Math.max(12,45,3,99,7));
+        
+      
+        //   20. Calculate:
+      
+        //   * Square root of **256**
+        //   * **3 raised to the power of 4** ***/
+        // * Absolute value of **-123**
+        console.log(Math.sqrt(256));
+        console.log(Math.pow(3,4));
+        console.log(Math.abs(-123));
+        
+
+
+    </script>
+
+</body>
+
+</html>

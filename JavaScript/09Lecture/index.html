@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Calculator</title>
+</head>
+  <style>
+    .btn {
+      background-color: #2563eb;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    .btn:hover {
+      background-color: #1d4ed8;
+      transform: scale(1.05);
+    }
+  </style>
+
+<body class=" min-h-screen flex items-center justify-center">
+
+  <div class="bg-gray-800 p-6 rounded-2xl shadow-2xl w-80 text-white space-y-4">
+    
+    <h1 class="text-2xl font-bold text-center text-blue-400">
+      Simple Calculator
+    </h1>
+
+   
+    <div class="space-y-3">
+      <input 
+        id="num1" 
+        type="number" 
+        placeholder="Enter first number"
+        class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600"
+      />
+
+      <input 
+        id="num2" 
+        type="number" 
+        placeholder="Enter second number"
+        class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 "
+      />
+    </div>
+
+    <div class="grid grid-cols-4 gap-3">
+      <button onclick="calculate('+')" class="btn">+</button>
+      <button onclick="calculate('-')" class="btn">−</button>
+      <button onclick="calculate('*')" class="btn">×</button>
+      <button onclick="calculate('/')" class="btn">÷</button>
+    </div>
+
+   
+    <div 
+      id="result"
+      class="bg-gray-700 text-center p-3 rounded-lg text-lg font-semibold"
+    >
+      Result will appear here
+    </div>
+
+  </div>
+
+
+    <script>
+  function calculate(operator) {
+    let num1 = Number(document.getElementById("num1").value);
+    let num2 = Number(document.getElementById("num2").value);
+
+    let resultBox = document.getElementById("result");
+
+    if (isNaN(num1) || isNaN(num2)) {
+      resultBox.innerText = "Please enter valid numbers";
+      return;
+    }
+
+    let result;
+
+    if (operator === "+") {
+      result = num1 + num2;
+    } 
+    else if (operator === "-") {
+      result = num1 - num2;
+    } 
+    else if (operator === "*") {
+      result = num1 * num2;
+    } 
+    else if (operator === "/") {
+      if (num2 === 0) {
+        resultBox.innerText = "Cannot divide by zero";
+        return;
+      }
+      result = num1 / num2;
+    }
+
+    resultBox.innerText = `Result: ${result}`;
+  }
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 5</title>
+</head>
+
+<body>
+    <h1>task5</h1>
+    <script>
+        //         # Practical Tasks — JavaScript Conditional Statements
+
+
+        // ---
+
+        // ## 1. Check if a number is positive, negative, or zero.
+        // const num=7;
+        // if(num > 0){
+        //     console.log("num is postive");   
+        // }else if(num < 0){
+        //     console.log("num is negative");
+
+        // }else {
+        //     console.log("number is zero");
+
+        // }
+
+        // ## 2. Take a user's age and check if they are eligible to vote (18+).
+        // const age =18
+        // if(age>18){
+        //     console.log('you can vote');
+
+        // }else if(age<18){
+        //     console.log('you cannot vote');
+
+        // }else{
+        //     console.log("you need a voter'id" );
+
+        // }
+
+        // ## 3. Check whether a given number is even or odd.
+        // const num =90;
+        // if(num%2==0){
+        //     console.log('number is even');
+
+        // }else{
+        //     console.log('number is odd');
+
+        // }
+
+        // ## 4. Take marks (0–100) and print the grade using conditions:
+
+        // * A (90+)
+        // * B (80–89)
+        // * C (70–79)
+        // * D (60–69)
+        // * F (Below 60)
+
+        // const marks = 70 
+        // if(marks >= 90 && marks <= 100){
+        //     console.log('you score A GRADE');
+
+        // }else if(marks >= 80 && marks <= 89 ){
+        //        console.log('you score B GRADE');
+        // }else if(marks >= 70 && marks <= 79 ){
+        //        console.log('you score C GRADE');
+        // }else if(marks >= 60 && marks <= 69 ){
+        //        console.log('you score D GRADE');
+        // }else{
+        //      console.log('you score F GRADE');
+        // }
+
+        // ## 5. Take a username and password, verify if both match predefined values.
+        // const username ='shivam'
+        // const password = 12345678
+
+        // const promptUsername = prompt("enter username")
+        // const promptPassword = parseInt(prompt("enter passsword"))
+        // if(promptUsername === username && promptPassword === password){
+        //     console.log('you can access');
+        // }else{
+        //     console.log('access denied');
+        // }
+
+
+
+        // ## 6. Check if a year is a leap year.
+
+
+        // ## 7. Given three numbers, print the largest number.
+        // let a=200;
+        // let b=10;
+
+        // let d=50;
+        // let largest;
+        //   if(a>b){
+        // largest = a
+        //   }else{
+        //     largest = b
+        //   }
+
+        //   console.log('largest number is',largest);
+
+        // ## 8. Check if a person qualifies for a loan:
+
+        // * Age > 21
+        // * Salary > 25000
+
+        let Age = 21
+        let Salary = 25000
+
+        if (Age > 21 && Salary > 25000) {
+            console.log('you are eligible for loan');
+        } else {
+            console.log('you are not eligible for loan');
+
+        }
+
+
+
+        // ## 9. Take temperature and print weather conditions:
+
+        // * Hot (30+)
+        // * Warm (20–29)
+        // * Cold (Below 20)
+
+        const temp = 25;
+        if (temp < 20) {
+            console.log('temprature is cold');
+        } else if (temp >= 20 && temp <= 29) {
+            console.log('temprature is warm');
+        } else {
+            console.log('temprature is hot');
+        }
+
+        // ## 10. Check if a number is divisible by 3 and 5.
+        // const num = 34
+        // if(num %3 === 0 && num % 5 === 0){
+        //     console.log('Number is dividible by 3 and 5');
+
+        // }else{
+        //     console.log('Number is not dividible by 3 and 5');
+
+        // }
+
+        // ## 11. Use `switch` to print day name based on day number (1–7).
+        // const day = 1
+        // switch (day) {
+        //     case 1: console.log('Monday');
+        //         break;
+        //     case 2: console.log('tuesday');
+        //         break;
+        //     case 3: console.log('wednesday');
+        //         break;
+        //     case 4: console.log('thrusday');
+        //         break;
+        //     case 5: console.log('friday');
+        //         break;
+        //     case 6: console.log('saturday');
+        //         break;
+        //     case 7: console.log('sunday');
+        //         break;
+        //     default:
+        //         break;
+        // }
+
+        // ## 12. Use `switch` for simple calculator:
+
+        // * Add
+        // * Subtract
+        // * Multiply
+        // * Divide
+// let a=5,b=3;
+//         const operation = prompt('enter operation sign:')
+//         switch (operation) {
+//             case "+":console.log(a+b);
+//             break;
+//             case "-":console.log(a-b);
+//             break;
+//             case "*":console.log(a*b);
+//             break;
+//             case "/":console.log(a/b);
+//             break;
+        
+//             default:console.log('selct only +,-,*,/ operation');
+            
+//                 break;
+//         }
+
+        // ## 13. Check if a string starts with the letter "A" or "a".
+//         const str ='apple'
+//         if(str.toLowerCase().startsWith("a")){
+//             console.log('Yes, String starts with A');
+            
+//         }else{
+//              console.log('no, String not starts with A');
+
+//         }
+
+//         // ## 14. Check if a number lies between 50 and 100.
+//         const num =7;
+//         if(num >=50 && num <=100){
+//             console.log('yes number between 50 to 100');
+            
+//         }else{
+// console.log('no number between 50 to 100');
+
+//         }
+
+        // ## 15. Based on time (0–23), print:
+
+        // * Morning (5–11)
+        // * Afternoon (12–17)
+        // * Evening (18–21)
+        // * Night (22–4)
+
+        // ## 16. Take two numbers and a comparison operator (>, <, ==) and evaluate the result.
+        // const num1=6;
+        // const num2=7;
+        // console.log(a>b);
+        // console.log(a>b);
+        // console.log(a==b);
+        
+
+        // ## 17. Check if a character is a vowel or consonant.
+
+//         let str = 's'
+// if(str=="a" || str =="e" || str=="i" || str=="o" || str=="u"){
+//     console.log('it is vowel  ');
+    
+// }else{
+//     console.log('it is a constant');
+    
+// }
+
+        // ## 18. Check if a user is eligible for a discount:
+
+
+        // * New user OR purchase amount > 1000
+        const isnewUser = false
+        const purAmt = 100
+        if(purAmt > 1000 || isnewUser){
+            console.log("yes it is eligible for discount");
+            
+        }else{
+            console.log('not eligible for discount');
+            
+        }
+
+        // ## 19. Nested condition: Check if a number is positive, and inside check if it's even or odd.
+
+        //  const num=12
+        //  if(num >0){
+        //     if(num %2==0){
+        //         console.log('it is even');
+                
+        //     }else{
+        //             console.log('it is odd');
+        //     }
+        //  }else{
+        //         console.log('it is negative num');
+        //  }
+
+        // ## 20. Use `switch` to print the month name (1–12).
+        // ---
+// let month =  parseInt(prompt("enter month")) ;
+// console.log(month);
+
+
+// switch (month) {
+//     case 1:console.log("january");
+//         break;
+//      case 2:console.log("feb");
+//         break;
+//          case 3:console.log("march");
+//         break;
+//          case 4:console.log("april");
+//         break;
+//          case 5:console.log("may");
+//         break;
+//          case 6:console.log("june");
+//         break;
+//          case 7:console.log("july");
+//         break;
+//          case 8:console.log("aug");
+//         break;
+//          case 9:console.log("sep");
+//         break;
+//          case 10:console.log("oct");
+//         break;
+//          case 11:console.log("nov");
+//         break;
+//          case 12:console.log("dec");
+//         break;    
+
+//     default:console.log("choose number from 1 to 12");
+//         break;
+// }
+
+    </script>
+</body>
+
+</html>

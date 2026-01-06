@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    * {
+        padding: 0;
+        margin: 0;
+
+    }
+
+    body {
+        background-color: #FFCDC9;
+    }
+
+    .maincontainer {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 50%;
+        margin: auto;
+        background-color: #FFCDC9;
+    }
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        border: 1px solid rgb(192, 190, 190);
+        gap: 10px;
+        background: #FEEAC9;
+        border-radius: 5px;
+        padding: 40px;
+    }
+
+    .inputs {
+        display: flex;
+        width: 100%;
+        gap: 20px;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        margin: 14px;
+        padding: 10px;
+        border: 1px solid gray;
+        border-radius: 5px;
+        background: #FFCDC9;
+    }
+
+    .buttons {
+        display: flex;
+        gap: 10px;
+        margin: 14px;
+        padding: 10px;
+    }
+
+    input {
+        outline: none;
+        border: 1px solid gray;
+        border-radius: 10px;
+        padding: 3px;
+        width: 100%;
+        margin: 5px;
+    }
+
+    .buttons {
+
+        width: 100%;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    button {
+        background: #FDACAC;
+        /* padding: 12px; */
+        text-align: center;
+        border-radius: 5px;
+        font-weight: 600;
+        font-size: 23px;
+        border: 1px solid gray;
+        outline: none;
+        width: 50px;
+        height: 50px;
+    }
+
+
+    p {
+        background: #FD7979;
+        border: 1px solid gray;
+        border-radius: 8px;
+
+        width: 400px;
+        font-size: 23px;
+        padding: 4px;
+        text-align: center;
+
+    }
+</style>
+
+<body>
+    <div class="maincontainer">
+        <div class="container">
+            <h1>Calculator</h1>
+            <div class="inputs">
+                <input type="text" placeholder="Enter first Number.." id="num1">
+                <input type="text" placeholder="Enter Second Number.." id="num2">
+            </div>
+            <div class="buttons">
+                <button onclick="calculation('+')">+</button>
+                <button onclick="calculation('-')">-</button>
+                <button onclick="calculation('*')">*</button>
+                <button onclick="calculation('/')">/ </button>
+            </div>
+            <div>
+                <p id="para">output</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        function hello(operator){
+            console.log('hello' , operator);
+            
+        }
+        const para = document.getElementById("para")
+        
+        function calculation(operator){
+            const num2 = parseInt(document.getElementById("num2").value)
+            const num1 = parseInt(document.getElementById("num1").value)
+            console.log(num1,num2);
+            if(isNaN(num1) || isNaN(num2)){
+para.innerHTML='  Enter a valid number'
+return;
+            }
+         if(operator=='+'){
+               para.innerHTML=num1+num2; 
+            } else if(operator=='-'){
+               para.innerHTML=num1-num2; 
+            } else if(operator=='*'){
+               para.innerHTML=num1*num2; 
+            } else if(operator=='/'){
+               para.innerHTML=num1/num2; 
+            }
+        }
+    </script>
+</body>
+
+</html>

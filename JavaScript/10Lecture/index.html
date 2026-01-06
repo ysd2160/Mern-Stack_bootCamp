@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form validatiob</title>
+    <style>
+        span{
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" id="username">
+    <span id="error1"> </span>
+    <br/>
+    <br/>
+    <input type="password" id="password">
+     <span id="error2"> </span>
+   <br/>
+   <br/>
+    <button onclick="submitHandler()">
+submit
+    </button>
+    <script>
+        let error1 = document.getElementById("error1")
+        let error2 = document.getElementById("error2")
+        function submitHandler(){
+            let username = document.getElementById('username').value
+            let password = document.getElementById('password').value
+            if(!username){
+                // console.log('Enter a text it is required');
+                error1.innerHTML='username fields are required'
+                
+            }
+            if(!password){
+                // console.log('Enter a text it is required');
+                error2.innerHTML='password fields are required'
+                
+            }
+        }
+    </script>
+</body>
+</html>
